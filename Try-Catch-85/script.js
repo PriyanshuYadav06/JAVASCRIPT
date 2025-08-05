@@ -1,0 +1,8 @@
+try{
+    console.log(a);
+}catch(err){
+    console.log(err);
+}finally{
+    console.log("I am in the finally");
+}
+console.log(3+7);

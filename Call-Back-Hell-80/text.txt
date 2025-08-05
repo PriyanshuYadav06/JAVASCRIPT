@@ -1,0 +1,15 @@
+synchronus calling 
+
+
+
+function makeRequest(method,url){
+    const xhr=new XMLHttpRequest();
+    // xhr.responseType="json";
+    xhr.addEventListener("load",()=>{
+        console.log(JSON.parse(xhr.response));
+    })
+    xhr.open(method,url,false);
+    xhr.send();
+}
+makeRequest("GET","https://dummyjson.com/users");
+makeRequest("GET","https://dummyjson.com/posts/user/5");
